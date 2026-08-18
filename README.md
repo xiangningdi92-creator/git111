@@ -9,6 +9,14 @@ npm install
 npm run dev
 ```
 
+## 在线访问
+
+项目已配置 GitHub Pages 自动部署。推送到 `main` 后，网站地址为：
+
+https://xiangningdi92-creator.github.io/git111/
+
+第一次部署前，请在 GitHub 仓库的 `Settings` -> `Pages` 中，将 `Source` 设置为 `GitHub Actions`。
+
 当前版本包含：
 
 - 专注 / 休息计时与本地任务清单

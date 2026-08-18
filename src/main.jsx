@@ -25,6 +25,7 @@ import {
 import "./styles.css";
 
 const STORAGE_KEY = "lulu-study-companion-v1";
+const luluAsset = `${import.meta.env.BASE_URL}lulu.svg`;
 
 const defaultTasks = [
   { id: "task-1", title: "复习线性代数第 3 章", estimate: 45, done: false },
@@ -318,7 +319,7 @@ function App() {
           </div>
           <div className="mascot-stage" aria-label="噜噜正在陪伴你">
             <div className="sun-disc" />
-            <img src="/lulu.svg" alt="噜噜，小小的学习陪伴者" />
+            <img src={luluAsset} alt="噜噜，小小的学习陪伴者" />
             <div className="speech-bubble">我在这里，陪你一会儿。</div>
           </div>
         </section>
