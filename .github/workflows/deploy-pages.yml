@@ -34,7 +34,11 @@ jobs:
         run: npm run build
 
       - name: Add SPA fallback
-        run: cp dist/index.html dist/404.html
+        run: |
+          cp dist/index.html dist/404.html
+          mkdir -p dist/study dist/avatar
+          cp dist/index.html dist/study/index.html
+          cp dist/index.html dist/avatar/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
