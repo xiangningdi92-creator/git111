@@ -1,0 +1,19 @@
+{
+  "name": "噜噜学习陪伴",
+  "short_name": "噜噜",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#e8f4ef",
+  "background_color": "#f7fbf8",
+  "description": "治愈系专注计时、任务清单、白噪音与温和学习陪伴。",
+  "icons": [
+    {
+      "src": "./lulu.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
